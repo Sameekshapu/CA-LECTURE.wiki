@@ -1,3 +1,3 @@
-##Stalls due to Data Hazards
+## Stalls due to Data Hazards
 
 
